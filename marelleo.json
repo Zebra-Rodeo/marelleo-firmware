@@ -1,8 +1,8 @@
 {
-  "version": "0.8.5",
+  "version": "0.8.6",
   "materiel": "carte imprimee",
   "url": "https://maj.marelleo.org/firmware.bin",
-  "taille": 2436784,
-  "md5": "0ba1616b272a60019247c510a8b89793",
-  "notes": "diagnostic : boite noire des demarrages"
+  "taille": 2437648,
+  "md5": "90b84e3a2170e92978eb593d04a99f03",
+  "notes": "diagnostic : consommateurs allumes un par un sur batterie"
 }

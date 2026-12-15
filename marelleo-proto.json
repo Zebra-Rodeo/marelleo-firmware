@@ -1,8 +1,8 @@
 {
-  "version": "0.8.5",
+  "version": "0.8.6",
   "materiel": "prototype",
   "url": "https://maj.marelleo.org/firmware-proto.bin",
-  "taille": 2433072,
-  "md5": "a0a3b907eca7e3bee05a9bc8ea75a1ae",
-  "notes": "diagnostic : boite noire des demarrages"
+  "taille": 2433808,
+  "md5": "4efef8955cc780b0dc694ad5c8f4f9c4",
+  "notes": "diagnostic : consommateurs allumes un par un sur batterie"
 }
