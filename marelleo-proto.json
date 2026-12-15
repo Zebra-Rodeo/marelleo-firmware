@@ -1,8 +1,8 @@
 {
-  "version": "0.8.7",
+  "version": "0.8.8",
   "materiel": "prototype",
   "url": "https://maj.marelleo.org/firmware-proto.bin",
-  "taille": 2433872,
-  "md5": "af9adccd1f80aa8bd357a8f0ce53dd82",
-  "notes": "diagnostic : une variante par allumage sur batterie"
+  "taille": 2433744,
+  "md5": "c94b0753b4ba6c2bfcbf8bf7f79228de",
+  "notes": "depart en douceur apres une coupure sur batterie, boite noire des demarrages"
 }
