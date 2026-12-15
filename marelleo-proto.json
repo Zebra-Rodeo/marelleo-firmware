@@ -1,8 +1,8 @@
 {
-  "version": "0.8.1",
+  "version": "0.8.2",
   "materiel": "prototype",
   "url": "https://maj.marelleo.org/firmware-proto.bin",
-  "taille": 2409296,
-  "md5": "962170a02931a476a8c684721e77ef69",
-  "notes": "flux muet repris, adresse qui finit ne reboucle plus"
+  "taille": 2426352,
+  "md5": "5c67a4cd30fb44033384f4b623eabf7f",
+  "notes": "extinction sans boucle, lecture des flux fiabilisee, rappel en pause, journal des demarrages"
 }
