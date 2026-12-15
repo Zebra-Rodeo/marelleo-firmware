@@ -1,8 +1,8 @@
 {
-  "version": "0.8.3",
+  "version": "0.8.4",
   "materiel": "carte imprimee",
   "url": "https://maj.marelleo.org/firmware.bin",
-  "taille": 2430272,
-  "md5": "95881d980f4e15fb91a4b17547fc538a",
-  "notes": "oubli du WiFi au bouton : 3 s comptees depuis l'allumage, confirmation sonore"
+  "taille": 2432256,
+  "md5": "fd675fd96e23200710242cd97a40fc1b",
+  "notes": "trace des redemarrages voulus, oubli du WiFi qui ecrit vraiment"
 }

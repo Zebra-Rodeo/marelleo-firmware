@@ -1,8 +1,8 @@
 {
-  "version": "0.8.3",
+  "version": "0.8.4",
   "materiel": "prototype",
   "url": "https://maj.marelleo.org/firmware-proto.bin",
-  "taille": 2426656,
-  "md5": "0b0d4b49619550f7086f45f02aceb397",
-  "notes": "oubli du WiFi au bouton : 3 s comptees depuis l'allumage, confirmation sonore"
+  "taille": 2428784,
+  "md5": "7d68fd93a8efea6874cca968d2dfb554",
+  "notes": "trace des redemarrages voulus, oubli du WiFi qui ecrit vraiment"
 }
