@@ -1,8 +1,8 @@
 {
-  "version": "0.8.6",
+  "version": "0.8.7",
   "materiel": "carte imprimee",
   "url": "https://maj.marelleo.org/firmware.bin",
-  "taille": 2437648,
-  "md5": "90b84e3a2170e92978eb593d04a99f03",
-  "notes": "diagnostic : consommateurs allumes un par un sur batterie"
+  "taille": 2437600,
+  "md5": "3fe65ef2f74baad6eb0453505092ee48",
+  "notes": "diagnostic : une variante par allumage sur batterie"
 }

@@ -1,8 +1,8 @@
 {
-  "version": "0.8.6",
+  "version": "0.8.7",
   "materiel": "prototype",
   "url": "https://maj.marelleo.org/firmware-proto.bin",
-  "taille": 2433808,
-  "md5": "4efef8955cc780b0dc694ad5c8f4f9c4",
-  "notes": "diagnostic : consommateurs allumes un par un sur batterie"
+  "taille": 2433872,
+  "md5": "af9adccd1f80aa8bd357a8f0ce53dd82",
+  "notes": "diagnostic : une variante par allumage sur batterie"
 }
