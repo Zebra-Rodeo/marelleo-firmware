@@ -1,8 +1,8 @@
 {
-  "version": "0.8.4",
+  "version": "0.8.5",
   "materiel": "carte imprimee",
   "url": "https://maj.marelleo.org/firmware.bin",
-  "taille": 2432256,
-  "md5": "fd675fd96e23200710242cd97a40fc1b",
-  "notes": "trace des redemarrages voulus, oubli du WiFi qui ecrit vraiment"
+  "taille": 2436784,
+  "md5": "0ba1616b272a60019247c510a8b89793",
+  "notes": "diagnostic : boite noire des demarrages"
 }

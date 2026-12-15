@@ -1,8 +1,8 @@
 {
-  "version": "0.8.4",
+  "version": "0.8.5",
   "materiel": "prototype",
   "url": "https://maj.marelleo.org/firmware-proto.bin",
-  "taille": 2428784,
-  "md5": "7d68fd93a8efea6874cca968d2dfb554",
-  "notes": "trace des redemarrages voulus, oubli du WiFi qui ecrit vraiment"
+  "taille": 2433072,
+  "md5": "a0a3b907eca7e3bee05a9bc8ea75a1ae",
+  "notes": "diagnostic : boite noire des demarrages"
 }
