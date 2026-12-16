@@ -1,8 +1,8 @@
 {
-  "version": "0.8.8",
+  "version": "0.9.0",
   "materiel": "carte imprimee",
   "url": "https://maj.marelleo.org/firmware.bin",
-  "taille": 2437616,
-  "md5": "bc1b995e06ecd6c6e6f77e60fc7518ff",
-  "notes": "depart en douceur apres une coupure sur batterie, boite noire des demarrages"
+  "taille": 2560240,
+  "md5": "67ae6569f8b92f565c4e7a1c37b27e54",
+  "notes": "Reprise de lecture : une figurine reprend la ou on l'avait laissee. Volume maximum reglable depuis la page. Alerte de batterie basse a l'allumage. Nouveaux sons."
 }

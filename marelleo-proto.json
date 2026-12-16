@@ -1,8 +1,8 @@
 {
-  "version": "0.8.8",
+  "version": "0.9.0",
   "materiel": "prototype",
   "url": "https://maj.marelleo.org/firmware-proto.bin",
-  "taille": 2433744,
-  "md5": "c94b0753b4ba6c2bfcbf8bf7f79228de",
-  "notes": "depart en douceur apres une coupure sur batterie, boite noire des demarrages"
+  "taille": 2556768,
+  "md5": "8234b2e159eac545a2d7105213a411ef",
+  "notes": "Reprise de lecture : une figurine reprend la ou on l'avait laissee. Volume maximum reglable depuis la page. Alerte de batterie basse a l'allumage. Nouveaux sons."
 }
