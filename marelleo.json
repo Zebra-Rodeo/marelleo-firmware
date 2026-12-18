@@ -1,8 +1,8 @@
 {
-  "version": "0.9.2",
+  "version": "0.9.3",
   "materiel": "carte imprimee",
   "url": "https://maj.marelleo.org/firmware.bin",
-  "taille": 2539360,
-  "md5": "933c01c492c8d4ecdd8a923f2085d730",
-  "notes": "Un son confirme la pose d'une figurine. Mesures du temps de demarrage."
+  "taille": 2538944,
+  "md5": "d06354f981c1de9ca3c2b0a81d7d7f4a",
+  "notes": "Interface plus fiable. Mesures du temps de demarrage, suite."
 }
