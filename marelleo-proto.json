@@ -1,8 +1,8 @@
 {
-  "version": "0.9.1",
+  "version": "0.9.2",
   "materiel": "prototype",
   "url": "https://maj.marelleo.org/firmware-proto.bin",
-  "taille": 2534256,
-  "md5": "4ae6f3a517fa20fba1b50928dfec7a07",
-  "notes": "La boite ne s'eteint plus quand on baisse le son a fond : seul le declic l'eteint. Page et application plus reactives, les radios demarrent plus vite."
+  "taille": 2535424,
+  "md5": "8ee5301007820283f432614e34c48c8f",
+  "notes": "Un son confirme la pose d'une figurine. Mesures du temps de demarrage."
 }
