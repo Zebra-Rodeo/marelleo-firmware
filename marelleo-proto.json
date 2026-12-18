@@ -1,8 +1,8 @@
 {
-  "version": "0.9.3",
+  "version": "0.9.4",
   "materiel": "prototype",
   "url": "https://maj.marelleo.org/firmware-proto.bin",
-  "taille": 2535024,
-  "md5": "3da62adbd5c57ae15c438d8e1e7dd744",
-  "notes": "Interface plus fiable. Mesures du temps de demarrage, suite."
+  "taille": 2540560,
+  "md5": "01d7429fa506563f39db396e7d1af6e4",
+  "notes": "Demarrage des histoires plus rapide : carte lue plus vite, bouton Optimiser les sons dans les reglages."
 }

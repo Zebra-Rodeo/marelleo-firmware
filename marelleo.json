@@ -1,8 +1,8 @@
 {
-  "version": "0.9.3",
+  "version": "0.9.4",
   "materiel": "carte imprimee",
   "url": "https://maj.marelleo.org/firmware.bin",
-  "taille": 2538944,
-  "md5": "d06354f981c1de9ca3c2b0a81d7d7f4a",
-  "notes": "Interface plus fiable. Mesures du temps de demarrage, suite."
+  "taille": 2544192,
+  "md5": "65fb6a1f0bb89d4d4bc31d6a74fb6b72",
+  "notes": "Demarrage des histoires plus rapide : carte lue plus vite, bouton Optimiser les sons dans les reglages."
 }
