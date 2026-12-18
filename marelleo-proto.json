@@ -1,8 +1,8 @@
 {
-  "version": "0.9.4",
+  "version": "0.9.5",
   "materiel": "prototype",
   "url": "https://maj.marelleo.org/firmware-proto.bin",
-  "taille": 2540560,
-  "md5": "01d7429fa506563f39db396e7d1af6e4",
-  "notes": "Demarrage des histoires plus rapide : carte lue plus vite, bouton Optimiser les sons dans les reglages."
+  "taille": 2541936,
+  "md5": "907030f9bbb452a3233f1cbe44902c44",
+  "notes": "La suppression des fichiers inutilises fonctionne. L'optimisation des sons explique ses echecs."
 }

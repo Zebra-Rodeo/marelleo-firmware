@@ -1,8 +1,8 @@
 {
-  "version": "0.9.4",
+  "version": "0.9.5",
   "materiel": "carte imprimee",
   "url": "https://maj.marelleo.org/firmware.bin",
-  "taille": 2544192,
-  "md5": "65fb6a1f0bb89d4d4bc31d6a74fb6b72",
-  "notes": "Demarrage des histoires plus rapide : carte lue plus vite, bouton Optimiser les sons dans les reglages."
+  "taille": 2545552,
+  "md5": "8865eae5ddaa62d8fffb0c055f605d96",
+  "notes": "La suppression des fichiers inutilises fonctionne. L'optimisation des sons explique ses echecs."
 }
