@@ -1,8 +1,8 @@
 {
-  "version": "0.9.0",
+  "version": "0.9.1",
   "materiel": "carte imprimee",
   "url": "https://maj.marelleo.org/firmware.bin",
-  "taille": 2560240,
-  "md5": "67ae6569f8b92f565c4e7a1c37b27e54",
-  "notes": "Reprise de lecture : une figurine reprend la ou on l'avait laissee. Volume maximum reglable depuis la page. Alerte de batterie basse a l'allumage. Nouveaux sons."
+  "taille": 2538144,
+  "md5": "0b2cf4d69d06992fa705119bb5411aa3",
+  "notes": "La boite ne s'eteint plus quand on baisse le son a fond : seul le declic l'eteint. Page et application plus reactives, les radios demarrent plus vite."
 }
